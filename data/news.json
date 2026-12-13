@@ -486,42 +486,6 @@
     "link": "#"
   },
   {
-    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-    "snippet": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/12/2026, 9:01:48 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
-    "snippet": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League rele",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/12/2026, 7:59:32 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-    "snippet": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/12/2026, 7:59:25 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Brentford move into top four with comfortable win at Fulham",
-    "snippet": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/12/2026, 7:59:28 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
-    "link": "#"
-  },
-  {
     "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
     "snippet": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
     "category": "SPORTS",
@@ -549,15 +513,6 @@
     "link": "#"
   },
   {
-    "title": "Superb Sale beat Leinster in Dublin in Champions Cup thriller",
-    "snippet": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/12/2026, 7:25:09 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aee5/live/18b438b0-f665-11f1-87da-8f7c42777607.jpg",
-    "link": "#"
-  },
-  {
     "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
     "snippet": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
     "category": "SPORTS",
@@ -567,12 +522,57 @@
     "link": "#"
   },
   {
+    "title": "Superb Sale beat Leinster in Dublin in Champions Cup thriller",
+    "snippet": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/12/2026, 7:25:09 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aee5/live/18b438b0-f665-11f1-87da-8f7c42777607.jpg",
+    "link": "#"
+  },
+  {
     "title": "Britain's Smith beaten by Bivol as two-weight world title dream dashed",
     "snippet": "Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.",
     "category": "SPORTS",
     "source": "Global Pulse Intelligence",
     "time": "12/12/2026, 6:06:22 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ee/live/beb557b0-f653-11f1-9ab6-f7189ec9eaff.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+    "snippet": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/12/2026, 4:36:17 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+    "snippet": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/12/2026, 9:01:48 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
+    "snippet": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League rele",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/12/2026, 7:59:32 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+    "snippet": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/12/2026, 7:59:25 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
     "link": "#"
   },
   {
