@@ -1,20 +1,38 @@
 [
   {
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "snippet": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 10:02:36 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+    "link": "#"
+  },
+  {
+    "title": "G20 exposes rifts between Trump and allies on Russia",
+    "snippet": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 1:44:27 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+    "link": "#"
+  },
+  {
+    "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+    "snippet": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 11:36:02 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg",
+    "link": "#"
+  },
+  {
     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
     "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
     "category": "WORLD",
     "source": "Global Pulse Intelligence",
     "time": "12/15/2026, 9:32:38 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-    "snippet": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-    "category": "WORLD",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 6:22:58 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
     "link": "#"
   },
   {
@@ -27,6 +45,15 @@
     "link": "#"
   },
   {
+    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "snippet": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/15/2026, 7:32:53 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg",
+    "link": "#"
+  },
+  {
     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
     "snippet": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
     "category": "WORLD",
@@ -36,12 +63,12 @@
     "link": "#"
   },
   {
-    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-    "snippet": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "snippet": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
     "category": "WORLD",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 7:32:53 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg",
+    "time": "12/15/2026, 6:22:58 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
     "link": "#"
   },
   {
@@ -63,30 +90,48 @@
     "link": "#"
   },
   {
-    "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-    "snippet": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-    "category": "WORLD",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "snippet": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "category": "TECH",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 4:49:01 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
+    "time": "12/16/2026, 2:46:00 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
     "link": "#"
   },
   {
-    "title": "Belgium confirms raids on houses linked to DR Congo president",
-    "snippet": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-    "category": "WORLD",
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "snippet": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+    "category": "TECH",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 4:49:17 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg",
+    "time": "12/16/2026, 2:30:12 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
     "link": "#"
   },
   {
-    "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-    "snippet": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-    "category": "WORLD",
+    "title": "Meta launches changes for teens in US following $18bn settlement",
+    "snippet": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+    "category": "TECH",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 11:32:52 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41ad/live/74e2bfd0-f877-11f1-8602-43a0ec90194e.jpg",
+    "time": "12/16/2026, 1:31:55 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+    "snippet": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+    "category": "TECH",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 7:42:40 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+    "link": "#"
+  },
+  {
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "snippet": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+    "category": "TECH",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 6:21:05 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
     "link": "#"
   },
   {
@@ -95,7 +140,7 @@
     "category": "TECH",
     "source": "Global Pulse Intelligence",
     "time": "12/15/2026, 11:08:57 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
     "link": "#"
   },
   {
@@ -126,48 +171,66 @@
     "link": "#"
   },
   {
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+    "snippet": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "category": "BUSINESS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 9:11:30 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+    "link": "#"
+  },
+  {
+    "title": "What is happening to UK prices?",
+    "snippet": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+    "category": "BUSINESS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 12:28:25 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Travelodge criticised for ending bookings for rough sleepers",
+    "snippet": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+    "category": "BUSINESS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 2:12:01 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+    "link": "#"
+  },
+  {
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "snippet": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "category": "BUSINESS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 12:01:59 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Government to propose £150 fee on all households to fund BBC",
+    "snippet": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+    "category": "BUSINESS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 9:09:25 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
+    "link": "#"
+  },
+  {
     "title": "Will the Nvidia scandal help rival chip makers?",
     "snippet": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-    "category": "TECH",
+    "category": "BUSINESS",
     "source": "Global Pulse Intelligence",
     "time": "12/15/2026, 12:03:13 AM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
     "link": "#"
   },
   {
-    "title": "UK must build more data centres to support AI, says ex-PM Blair",
-    "snippet": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-    "category": "TECH",
+    "title": "Why cyber hacking is helping revive technology many thought obsolete",
+    "snippet": "A family business is helping Kodak's return to the international microfilm market.",
+    "category": "BUSINESS",
     "source": "Global Pulse Intelligence",
-    "time": "12/14/2026, 3:57:56 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c4e/live/bc9f7ca0-f7eb-11f1-a11e-7d1d67700488.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "snippet": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    "category": "TECH",
-    "source": "Global Pulse Intelligence",
-    "time": "12/14/2026, 12:53:07 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Anthropic boss says 'we don't know how' AI models work",
-    "snippet": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-    "category": "TECH",
-    "source": "Global Pulse Intelligence",
-    "time": "12/14/2026, 4:45:19 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Should India's bank customers be worried about their money?",
-    "snippet": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-    "category": "TECH",
-    "source": "Global Pulse Intelligence",
-    "time": "12/13/2026, 11:34:11 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+    "time": "12/16/2026, 12:39:36 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5324/live/f7c53600-f951-11f1-b36e-f5b06db2f034.png",
     "link": "#"
   },
   {
@@ -175,71 +238,17 @@
     "snippet": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
     "category": "BUSINESS",
     "source": "Global Pulse Intelligence",
-    "time": "12/16/2026, 12:16:03 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+    "time": "12/16/2026, 7:44:32 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
     "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    "snippet": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+    "snippet": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
     "category": "BUSINESS",
     "source": "Global Pulse Intelligence",
     "time": "12/16/2026, 3:00:46 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-    "snippet": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 1:07:23 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-    "snippet": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 4:46:39 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-    "snippet": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 8:44:20 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-    "snippet": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 3:14:24 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png",
-    "link": "#"
-  },
-  {
-    "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-    "snippet": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 1:46:54 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Car finance compensation scheme axed - how does it affect you?",
-    "snippet": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-    "category": "BUSINESS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 2:30:22 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0492/live/d6c616f0-f87e-11f1-a11e-7d1d67700488.jpg",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
@@ -267,6 +276,15 @@
     "source": "Global Pulse Intelligence",
     "time": "12/15/2026, 2:10:23 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+    "snippet": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+    "category": "SCIENCE",
+    "source": "Global Pulse Intelligence",
+    "time": "12/15/2026, 1:46:54 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
     "link": "#"
   },
   {
@@ -315,12 +333,12 @@
     "link": "#"
   },
   {
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "snippet": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "category": "SCIENCE",
+    "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
+    "snippet": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
+    "category": "HEALTH",
     "source": "Global Pulse Intelligence",
-    "time": "12/13/2026, 2:25:54 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+    "time": "12/16/2026, 5:56:05 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
@@ -405,21 +423,39 @@
     "link": "#"
   },
   {
-    "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
-    "snippet": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
-    "category": "HEALTH",
+    "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+    "snippet": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+    "category": "POLITICS",
     "source": "Global Pulse Intelligence",
-    "time": "12/10/2026, 12:03:26 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png",
+    "time": "12/16/2026, 8:18:35 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
-    "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-    "snippet": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+    "snippet": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
     "category": "POLITICS",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 10:17:57 PM",
+    "time": "12/16/2026, 10:58:13 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95d4/live/0596ed80-f93b-11f1-a177-cdd300155b36.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+    "snippet": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+    "category": "POLITICS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 11:21:38 AM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Landlords who fail to fix properties face fast-track seizure",
+    "snippet": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+    "category": "POLITICS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 2:34:08 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd00/live/32b9c500-f93e-11f1-a1cb-233952900ca7.jpg",
     "link": "#"
   },
   {
@@ -429,15 +465,6 @@
     "source": "Global Pulse Intelligence",
     "time": "12/15/2026, 5:00:53 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ec/live/f8d85d20-f874-11f1-b1cd-f33974b307a7.png",
-    "link": "#"
-  },
-  {
-    "title": "Scottish government opposes BBC licence fee council tax add-on",
-    "snippet": "Deputy First Minister Jenny Gilruth and Culture Secretary Màiri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities.",
-    "category": "POLITICS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 6:48:41 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e632/live/5c94ba30-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
     "link": "#"
   },
   {
@@ -468,21 +495,75 @@
     "link": "#"
   },
   {
-    "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-    "snippet": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-    "category": "POLITICS",
+    "title": "Newcastle United announce plan to build new stadium",
+    "snippet": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+    "category": "SPORTS",
     "source": "Global Pulse Intelligence",
-    "time": "12/14/2026, 7:37:42 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79e8/live/8b0c12e0-f85c-11f1-a11e-7d1d67700488.jpg",
+    "time": "12/16/2026, 12:24:05 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
     "link": "#"
   },
   {
-    "title": "UK electric vehicle sales target to be cut by government",
-    "snippet": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-    "category": "POLITICS",
+    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "snippet": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "category": "SPORTS",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 1:31:51 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+    "time": "12/16/2026, 11:31:58 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Baker becomes IPL's most expensive England player &amp; Stokes returns",
+    "snippet": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 9:14:47 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4c/live/99976670-f942-11f1-a177-cdd300155b36.jpg",
+    "link": "#"
+  },
+  {
+    "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+    "snippet": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 7:28:27 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
+    "link": "#"
+  },
+  {
+    "title": "How Man Utd youngsters can help first-team situation",
+    "snippet": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 7:52:48 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/982c/live/db123b90-f8aa-11f1-a177-cdd300155b36.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Injuries decimate Australia &amp; NZ for second Test",
+    "snippet": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 9:13:43 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+    "link": "#"
+  },
+  {
+    "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+    "snippet": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 8:23:02 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/181f/live/18cc0a40-f885-11f1-9aef-8f395e25563d.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Boxer Khelif wins first fight since Olympic controversy",
+    "snippet": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
+    "category": "SPORTS",
+    "source": "Global Pulse Intelligence",
+    "time": "12/16/2026, 9:35:20 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
     "link": "#"
   },
   {
@@ -495,84 +576,57 @@
     "link": "#"
   },
   {
-    "title": "Teenager Self becomes second-youngest main-draw winner",
-    "snippet": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+    "title": "The climbing 'nerd' drawn back to the sport by her Paralympic dream",
+    "snippet": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
     "category": "SPORTS",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 5:14:45 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc9a/live/5bb40740-f8da-11f1-8709-8773894d26e4.jpg",
+    "time": "12/16/2026, 6:44:15 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
     "link": "#"
   },
   {
-    "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-    "snippet": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-    "category": "SPORTS",
+    "title": "Banksy unveils mysterious new artwork in Wales",
+    "snippet": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
+    "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 10:00:03 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+    "time": "12/16/2026, 2:54:09 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/255d/live/ee6243f0-f960-11f1-9ec6-e95abe20823b.jpg",
     "link": "#"
   },
   {
-    "title": "Root 'grateful' for grandfather's influence",
-    "snippet": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
-    "category": "SPORTS",
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "snippet": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 5:43:09 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5cd/live/298627f0-f8ab-11f1-94a5-a7bbb50a8a75.jpg",
+    "time": "12/16/2026, 10:24:10 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg",
     "link": "#"
   },
   {
-    "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-    "snippet": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-    "category": "SPORTS",
+    "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+    "snippet": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+    "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 12:55:52 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
+    "time": "12/16/2026, 4:54:22 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
-    "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-    "snippet": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-    "category": "SPORTS",
+    "title": "How will the BBC licence fee change?",
+    "snippet": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+    "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 2:48:37 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+    "time": "12/16/2026, 2:49:41 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea58/live/8e00f6c0-f94a-11f1-8195-9b194497d3ab.png",
     "link": "#"
   },
   {
-    "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
-    "snippet": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
-    "category": "SPORTS",
+    "title": "Messy politics of funding the BBC far from over",
+    "snippet": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+    "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 1:19:41 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c204/live/e09b17d0-f887-11f1-9640-53a78e398cb4.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
-    "snippet": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 8:03:29 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d33/live/b5d804a0-f8b8-11f1-906a-7134ca70d12f.jpg",
-    "link": "#"
-  },
-  {
-    "title": "The teen sprinter whose unusual style went viral",
-    "snippet": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 6:32:28 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d83a/live/c42b66c0-f555-11f1-a3b0-edb0cfb0b68a.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Prince William criticises football finance regulations",
-    "snippet": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-    "category": "SPORTS",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 8:35:36 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f96/live/58f8d650-f8c3-11f1-a579-c307dab33d90.jpg",
+    "time": "12/16/2026, 8:18:35 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
     "link": "#"
   },
   {
@@ -585,12 +639,12 @@
     "link": "#"
   },
   {
-    "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
-    "snippet": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+    "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+    "snippet": "Amy Price dies after suffering with terminal lung disease.",
     "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 6:51:50 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bb9/live/4a319ff0-edd1-11f1-99a1-253766e7ad8b.jpg",
+    "time": "12/16/2026, 11:57:15 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f91/live/18e84b30-f88d-11f1-8c6e-a14b8e065084.jpg",
     "link": "#"
   },
   {
@@ -603,57 +657,12 @@
     "link": "#"
   },
   {
-    "title": "Katie Price pays tribute to mum Amy, 74, after her death",
-    "snippet": "Amy Price dies after suffering with terminal lung disease.",
+    "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+    "snippet": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
     "category": "CELEBRITY",
     "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 3:23:55 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f91/live/18e84b30-f88d-11f1-8c6e-a14b8e065084.jpg",
-    "link": "#"
-  },
-  {
-    "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
-    "snippet": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
-    "category": "CELEBRITY",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 12:44:10 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5569/live/bf02a150-f7e8-11f1-9c1a-3364855818c2.jpg",
-    "link": "#"
-  },
-  {
-    "title": "US star Dionne Warwick, 86, announces retirement from performing",
-    "snippet": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-    "category": "CELEBRITY",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 11:08:09 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/53c85a10-f874-11f1-aaf2-df08abe20933.jpg",
-    "link": "#"
-  },
-  {
-    "title": "South Africa's poet laureate Wally Serote dies aged 82",
-    "snippet": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-    "category": "CELEBRITY",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 11:19:06 AM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593e/live/cc22a280-f875-11f1-8602-43a0ec90194e.jpg",
-    "link": "#"
-  },
-  {
-    "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-    "snippet": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
-    "category": "CELEBRITY",
-    "source": "Global Pulse Intelligence",
-    "time": "12/14/2026, 3:08:00 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a2/live/416184c0-f7b4-11f1-8af3-d54e01305421.jpg",
-    "link": "#"
-  },
-  {
-    "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-    "snippet": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-    "category": "CELEBRITY",
-    "source": "Global Pulse Intelligence",
-    "time": "12/15/2026, 6:00:45 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118c/live/47b3ce00-f8ae-11f1-a177-cdd300155b36.jpg",
+    "time": "12/16/2026, 6:05:32 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f82d/live/32034fa0-f925-11f1-a177-cdd300155b36.jpg",
     "link": "#"
   }
 ]
