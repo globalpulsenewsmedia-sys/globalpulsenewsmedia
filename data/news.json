@@ -1,11 +1,20 @@
 [
   {
-    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
     "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "category": "WORLD",
     "source": "Global Pulse Intelligence",
-    "time": "12/26/2026, 9:38:10 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+    "time": "12/27/2026, 5:17:18 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/27/2026, 12:40:13 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
     "link": "#"
   },
   {
@@ -36,21 +45,21 @@
     "link": "#"
   },
   {
-    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-    "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "category": "WORLD",
-    "source": "Global Pulse Intelligence",
-    "time": "12/26/2026, 11:50:12 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-    "link": "#"
-  },
-  {
     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
     "snippet": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
     "category": "WORLD",
     "source": "Global Pulse Intelligence",
     "time": "12/26/2026, 11:03:13 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+    "link": "#"
+  },
+  {
+    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "snippet": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+    "category": "WORLD",
+    "source": "Global Pulse Intelligence",
+    "time": "12/27/2026, 5:20:03 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
     "link": "#"
   },
   {
@@ -78,15 +87,6 @@
     "source": "Global Pulse Intelligence",
     "time": "12/26/2026, 3:19:58 PM",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-    "link": "#"
-  },
-  {
-    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-    "snippet": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "category": "WORLD",
-    "source": "Global Pulse Intelligence",
-    "time": "12/26/2026, 12:10:29 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
     "link": "#"
   },
   {
@@ -252,6 +252,15 @@
     "link": "#"
   },
   {
+    "title": "Can putting away digital screens make for a happier life?",
+    "snippet": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+    "category": "SCIENCE",
+    "source": "Global Pulse Intelligence",
+    "time": "12/27/2026, 6:38:24 AM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
+    "link": "#"
+  },
+  {
     "title": "US storm continues to disrupt holiday travel",
     "snippet": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
     "category": "SCIENCE",
@@ -324,12 +333,12 @@
     "link": "#"
   },
   {
-    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "snippet": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-    "category": "SCIENCE",
+    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+    "snippet": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "category": "HEALTH",
     "source": "Global Pulse Intelligence",
-    "time": "12/24/2026, 2:22:48 PM",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+    "time": "12/26/2026, 12:10:29 PM",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
     "link": "#"
   },
   {
